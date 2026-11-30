@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://gtmpartner.ai/sitemap.xml",
+    sitemap: "https://plaintiffpilot.com/sitemap.xml",
   };
 }

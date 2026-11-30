@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   description:
     "Exclusive MVA leads that sign at 10 to 20%, plus PlaintiffPilot, our AI intake engine trained on personal injury, working every lead you've ever paid for. Reactivation included with your pilot. You pay nothing on an old lead until it signs.",
-  metadataBase: new URL("https://gtmpartner.ai"),
+  metadataBase: new URL("https://plaintiffpilot.com"),
   icons: {
     icon: "/favicon.svg",
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "GTM Partner",
-    url: "https://gtmpartner.ai",
+    url: "https://plaintiffpilot.com",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Exclusive MVA leads plus AI reactivation for personal injury firms" }],
     title: "Exclusive MVA Leads + AI Reactivation for Personal Injury Firms | GTM Partner",
     description:
